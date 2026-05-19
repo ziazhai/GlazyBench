@@ -1,0 +1,6669 @@
+[
+  {
+    "id": "2925",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      68,
+      64,
+      64
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "2929",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Neutral, Reduction",
+    "cone": "8-11",
+    "color_rgb": [
+      203,
+      210,
+      205
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "2930",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-11",
+    "color_rgb": [
+      174,
+      190,
+      177
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3175",
+    "transparency": "Transparent",
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      190,
+      193,
+      191
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3176",
+    "transparency": "Transparent",
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      193,
+      197,
+      194
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3177",
+    "transparency": "Transparent",
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      198,
+      200,
+      197
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3181",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      149,
+      168,
+      172
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3183",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      162,
+      175,
+      171
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3187",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      148,
+      162,
+      187
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3189",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      168,
+      186,
+      181
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3272",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      71,
+      100,
+      160
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3273",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      12,
+      54,
+      123
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3274",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      10,
+      40,
+      98
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3275",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      5,
+      33,
+      102
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3276",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      7,
+      30,
+      92
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3277",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      4,
+      21,
+      86
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3278",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      6,
+      18,
+      75
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3279",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      4,
+      13,
+      74
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3280",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      6,
+      17,
+      74
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3281",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      4,
+      14,
+      74
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3294",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      159,
+      179,
+      173
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3295",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      164,
+      183,
+      177
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3296",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      157,
+      183,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3297",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      157,
+      182,
+      177
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3298",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      155,
+      183,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3299",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      156,
+      183,
+      178
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3300",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      158,
+      175,
+      170
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3302",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      157,
+      179,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3303",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      157,
+      181,
+      177
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3304",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      159,
+      179,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3305",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      155,
+      181,
+      188
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3306",
+    "transparency": "Transparent",
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      203,
+      208,
+      212
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3324",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      226,
+      226,
+      223
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3326",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      229,
+      228,
+      225
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3417",
+    "transparency": "Opaque",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      34,
+      32,
+      32
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3453",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      160,
+      144,
+      77
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3454",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      199,
+      202,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3508",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      164,
+      171,
+      152
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3509",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      62,
+      91,
+      124
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3510",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      164,
+      172,
+      153
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3511",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      154,
+      171,
+      153
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3512",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      79,
+      106,
+      140
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3513",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      12,
+      51,
+      117
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3514",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      179,
+      186,
+      171
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3515",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      28,
+      64,
+      130
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3516",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      25,
+      62,
+      124
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3517",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      5,
+      17,
+      104
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3518",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      188,
+      193,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3519",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      80,
+      111,
+      144
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3520",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      5,
+      12,
+      107
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3521",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      15,
+      53,
+      135
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3522",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      7,
+      23,
+      115
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3523",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      191,
+      201,
+      187
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3524",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      112,
+      136,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3525",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      32,
+      66,
+      142
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3526",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      4,
+      40,
+      134
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3527",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      6,
+      12,
+      103
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3528",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      6,
+      12,
+      109
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3531",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      202,
+      207,
+      193
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3532",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      97,
+      125,
+      173
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3533",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      67,
+      98,
+      161
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3534",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      10,
+      35,
+      137
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3535",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      197,
+      202,
+      191
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3536",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      117,
+      139,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3537",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      26,
+      63,
+      145
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3538",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      11,
+      39,
+      134
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3539",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      201,
+      207,
+      199
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3540",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      81,
+      111,
+      170
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3541",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      41,
+      74,
+      155
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3542",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      10,
+      43,
+      143
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3547",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      199,
+      204,
+      195
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3548",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      114,
+      136,
+      184
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3549",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      21,
+      49,
+      153
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3550",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      12,
+      42,
+      149
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3551",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      214,
+      216,
+      210
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3552",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      128,
+      148,
+      194
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3553",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      50,
+      80,
+      166
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3554",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      23,
+      56,
+      158
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3556",
+    "transparency": "Opaque",
+    "surface": "Semi-matte",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-11",
+    "color_rgb": [
+      228,
+      222,
+      196
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3557",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      113,
+      101,
+      52
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3558",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      199,
+      203,
+      198
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3559",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      193,
+      190,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3560",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      172,
+      159,
+      132
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3561",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      163,
+      137,
+      93
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3562",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      138,
+      101,
+      42
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3806",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "8-12",
+    "color_rgb": [
+      221,
+      223,
+      223
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3826",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      140,
+      162,
+      160
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3827",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      140,
+      162,
+      160
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3828",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      140,
+      162,
+      160
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3829",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      130,
+      146,
+      120
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3830",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      130,
+      146,
+      120
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3831",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      130,
+      146,
+      120
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3832",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      130,
+      146,
+      120
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3861",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      184,
+      180,
+      206
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3862",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      15,
+      4,
+      152
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3863",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      137,
+      141,
+      129
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3864",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      98,
+      122,
+      112
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3865",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      47,
+      24,
+      154
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3866",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      25,
+      11,
+      84
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3867",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Purple",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      31,
+      7,
+      75
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3887",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      209,
+      211,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "3888",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      209,
+      211,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4287",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9",
+    "color_rgb": [
+      144,
+      168,
+      151
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4288",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9",
+    "color_rgb": [
+      180,
+      188,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4289",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9",
+    "color_rgb": [
+      187,
+      198,
+      195
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4338",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      125,
+      98,
+      47
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4339",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      74,
+      95,
+      91
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4340",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      44,
+      29,
+      19
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4343",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      26,
+      17,
+      8
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4344",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      26,
+      13,
+      7
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4345",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      23,
+      12,
+      6
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4346",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      31,
+      11,
+      5
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4347",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      17,
+      5,
+      4
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4376",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      124,
+      113,
+      80
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4377",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      173,
+      165,
+      133
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4378",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      219,
+      209,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4380",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      207,
+      202,
+      188
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4382",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      227,
+      227,
+      225
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "4571",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      177,
+      191,
+      187
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "6352",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      107,
+      109,
+      77
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "8610",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      201,
+      215,
+      216
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "9411",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      10,
+      33,
+      135
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "9412",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      45,
+      67,
+      146
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "11877",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      202,
+      212,
+      209
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "11878",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      188,
+      203,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "11879",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      188,
+      202,
+      195
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "13149",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      51,
+      44,
+      43
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "13158",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      11,
+      7,
+      4
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "13160",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-11",
+    "color_rgb": [
+      137,
+      80,
+      61
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "13161",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      45,
+      36,
+      23
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "16277",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Salt & Soda, Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      119,
+      99,
+      86
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "16664",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      128,
+      170,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "20547",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      184,
+      184,
+      169
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "20670",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Neutral",
+    "cone": "6",
+    "color_rgb": [
+      119,
+      133,
+      129
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "20754",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      219,
+      213,
+      203
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "20843",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      183,
+      179,
+      160
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21100",
+    "transparency": "Translucent",
+    "surface": null,
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      203,
+      198,
+      180
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21102",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "5-6",
+    "color_rgb": [
+      215,
+      209,
+      190
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21133",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      222,
+      217,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21182",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      43,
+      33,
+      117
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21183",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      45,
+      48,
+      97
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21184",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      49,
+      48,
+      81
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "21307",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      209,
+      204,
+      190
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "22939",
+    "transparency": "Opaque",
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      51,
+      39,
+      32
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "24872",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "11",
+    "color_rgb": [
+      76,
+      76,
+      73
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "24873",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "11",
+    "color_rgb": [
+      86,
+      87,
+      85
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25001",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "10-11",
+    "color_rgb": [
+      131,
+      52,
+      27
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25069",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      171,
+      185,
+      154
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25070",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      189,
+      188,
+      149
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25071",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      209,
+      197,
+      161
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25072",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      164,
+      189,
+      171
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25073",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      176,
+      192,
+      168
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25074",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      168,
+      177,
+      139
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25075",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      195,
+      191,
+      154
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25076",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      212,
+      198,
+      161
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "25288",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      186,
+      209,
+      208
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "26056",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      110,
+      118,
+      109
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "28755",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      156,
+      144,
+      121
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "29420",
+    "transparency": "Translucent",
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      200,
+      219,
+      218
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30086",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      128,
+      96,
+      69
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30087",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      53,
+      82,
+      99
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30088",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      241,
+      108,
+      74
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30089",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      237,
+      191,
+      113
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30090",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      244,
+      223,
+      136
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30091",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      186,
+      179,
+      169
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30092",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      213,
+      178,
+      141
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30093",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      73,
+      77,
+      72
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30094",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      240,
+      199,
+      192
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30095",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      82,
+      102,
+      103
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30096",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      223,
+      101,
+      93
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30097",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      62,
+      89,
+      128
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "30098",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "10",
+    "color_rgb": [
+      52,
+      72,
+      105
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32057",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      185,
+      189,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32058",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      157,
+      177,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32059",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      139,
+      158,
+      190
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32060",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      154,
+      169,
+      197
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32416",
+    "transparency": "Opaque",
+    "surface": "Smooth Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "4",
+    "color_rgb": [
+      177,
+      180,
+      185
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32617",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "6-8",
+    "color_rgb": [
+      213,
+      214,
+      212
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32618",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "6-8",
+    "color_rgb": [
+      178,
+      168,
+      147
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32619",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "6-8",
+    "color_rgb": [
+      213,
+      210,
+      205
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32620",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "8",
+    "color_rgb": [
+      199,
+      197,
+      191
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32622",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "8",
+    "color_rgb": [
+      174,
+      167,
+      153
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "32623",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "8",
+    "color_rgb": [
+      180,
+      173,
+      155
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "33833",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      105,
+      24,
+      21
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "33836",
+    "transparency": "Semi-opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      102,
+      34,
+      32
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "33838",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      14,
+      23,
+      38
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "33843",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-10",
+    "color_rgb": [
+      100,
+      29,
+      30
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34105",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "8",
+    "color_rgb": [
+      108,
+      109,
+      157
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34264",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      126,
+      124,
+      162
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34339",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      223,
+      225,
+      224
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34342",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      203,
+      213,
+      222
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34343",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      193,
+      206,
+      221
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34344",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      188,
+      199,
+      218
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34346",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      195,
+      204,
+      224
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34347",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      196,
+      203,
+      222
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34348",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      229,
+      223,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34349",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      228,
+      221,
+      194
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34350",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      223,
+      218,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34351",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      224,
+      221,
+      177
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34352",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      222,
+      223,
+      180
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34353",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      226,
+      221,
+      225
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34354",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      226,
+      224,
+      227
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34355",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      222,
+      212,
+      220
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34356",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      226,
+      215,
+      223
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34357",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      227,
+      214,
+      221
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34450",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      138,
+      125,
+      91
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34483",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      96,
+      24,
+      23
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34485",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      192,
+      101,
+      96
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34708",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-13",
+    "color_rgb": [
+      218,
+      194,
+      122
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34721",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-13",
+    "color_rgb": [
+      165,
+      187,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34731",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "6",
+    "color_rgb": [
+      151,
+      172,
+      164
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34755",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      223,
+      121,
+      116
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34756",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      212,
+      69,
+      68
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34757",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      205,
+      20,
+      29
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34758",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      216,
+      123,
+      100
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34759",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      213,
+      79,
+      51
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34760",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      235,
+      76,
+      52
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34761",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      242,
+      204,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34762",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      249,
+      167,
+      121
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34763",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      251,
+      129,
+      43
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34764",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      244,
+      152,
+      135
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34765",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      234,
+      94,
+      63
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34766",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      241,
+      65,
+      12
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34767",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      107,
+      81,
+      52
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34768",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      144,
+      96,
+      53
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34769",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      139,
+      77,
+      27
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34770",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      212,
+      209,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34771",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      210,
+      209,
+      167
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34772",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      203,
+      210,
+      149
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34773",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      225,
+      216,
+      207
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34774",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      227,
+      215,
+      209
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34775",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      228,
+      211,
+      209
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34776",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      203,
+      206,
+      202
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34777",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      189,
+      192,
+      196
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34778",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      188,
+      192,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34954",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      177,
+      204,
+      153
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34955",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      157,
+      196,
+      130
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34956",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      122,
+      181,
+      96
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34957",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      210,
+      184,
+      184
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34958",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      193,
+      145,
+      159
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34959",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      169,
+      102,
+      137
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34960",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      30,
+      111
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34961",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      4,
+      13,
+      70
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34962",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      9,
+      38,
+      86
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34963",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      181,
+      188,
+      188
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34964",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      147,
+      160,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34965",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      137,
+      146,
+      171
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34966",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      19,
+      83
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34968",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      6,
+      13,
+      52
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34969",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      16,
+      26,
+      54
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34970",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      4,
+      12,
+      69
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34971",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      11,
+      45
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34972",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      22,
+      36,
+      66
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34973",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      15,
+      23,
+      91
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34974",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      11,
+      14,
+      53
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34975",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      14,
+      16,
+      27
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34976",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      53,
+      67
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34977",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      4,
+      51,
+      65
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34978",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      7,
+      55,
+      67
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34979",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      161,
+      123,
+      112
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34980",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      106,
+      53,
+      51
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34981",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      74,
+      28,
+      30
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34982",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      73,
+      84,
+      118
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34983",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Purple",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      47,
+      39,
+      66
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34984",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      49,
+      34,
+      46
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34985",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      228,
+      217,
+      155
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34986",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      242,
+      212,
+      96
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34987",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      245,
+      203,
+      22
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34988",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      92,
+      95,
+      82
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34989",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      45,
+      49,
+      41
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34990",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      39,
+      54,
+      50
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34991",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      212,
+      216,
+      196
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34992",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      181,
+      188,
+      161
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34993",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      137,
+      139,
+      122
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34994",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      28,
+      34,
+      32
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34995",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      14,
+      16,
+      16
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "34996",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      13,
+      15,
+      14
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35635",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      223,
+      216,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35637",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      224,
+      214,
+      193
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35638",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      224,
+      211,
+      185
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35639",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      222,
+      208,
+      181
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35640",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      228,
+      217,
+      196
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35641",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      217,
+      205,
+      179
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35642",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      220,
+      205,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "35643",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      221,
+      203,
+      169
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36079",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      73,
+      80,
+      82
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36081",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      64,
+      50,
+      47
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36130",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6-7",
+    "color_rgb": [
+      163,
+      155,
+      143
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36141",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      106,
+      87,
+      81
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36142",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      94,
+      97,
+      99
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36521",
+    "transparency": "Opaque",
+    "surface": "Dry Matte",
+    "color_family": "Purple",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      130,
+      114,
+      143
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36523",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      151,
+      140,
+      129
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36525",
+    "transparency": "Opaque",
+    "surface": "Dry Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      90,
+      86,
+      77
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36526",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "10",
+    "color_rgb": [
+      172,
+      175,
+      152
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36529",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      191,
+      141,
+      103
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36530",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      157,
+      120,
+      85
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36577",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      163,
+      180,
+      199
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36578",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      175,
+      177,
+      192
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36579",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      181,
+      182,
+      202
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36581",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      144,
+      159,
+      191
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36582",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      174,
+      173,
+      193
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36770",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "?",
+    "color_rgb": [
+      139,
+      74,
+      58
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "36771",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "5½-7",
+    "color_rgb": [
+      129,
+      125,
+      166
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "37368",
+    "transparency": "Opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      138,
+      146,
+      155
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "37396",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-11",
+    "color_rgb": [
+      150,
+      187,
+      185
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38204",
+    "transparency": "Opaque",
+    "surface": null,
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6-8",
+    "color_rgb": [
+      205,
+      204,
+      170
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38278",
+    "transparency": "Semi-opaque",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "8-10",
+    "color_rgb": [
+      20,
+      25,
+      78
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38474",
+    "transparency": "Semi-opaque",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "6-8",
+    "color_rgb": [
+      145,
+      132,
+      121
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38580",
+    "transparency": "Opaque",
+    "surface": "Smooth Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      225,
+      193,
+      150
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38581",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      90,
+      94,
+      97
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38583",
+    "transparency": "Transparent",
+    "surface": "Semi-glossy",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      170,
+      156,
+      70
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38584",
+    "transparency": "Transparent",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      201,
+      194,
+      184
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38586",
+    "transparency": "Semi-opaque",
+    "surface": "Semi-glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      218,
+      218,
+      221
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38588",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      200,
+      197,
+      197
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38589",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      101,
+      128,
+      133
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38591",
+    "transparency": "Translucent",
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      180,
+      29,
+      32
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38592",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      174,
+      147,
+      133
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38593",
+    "transparency": "Opaque",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      149,
+      172,
+      151
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "38594",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      211,
+      212,
+      213
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39211",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-10",
+    "color_rgb": [
+      127,
+      121,
+      149
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39212",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      186,
+      186,
+      186
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39213",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      131,
+      140,
+      144
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39214",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      216,
+      218,
+      224
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39215",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      221,
+      192,
+      95
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39216",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      159,
+      180,
+      168
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39220",
+    "transparency": "Translucent",
+    "surface": "Satin-matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      170,
+      188,
+      177
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39224",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      176,
+      201,
+      199
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39231",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "10",
+    "color_rgb": [
+      170,
+      192,
+      190
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39232",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      185,
+      194,
+      192
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39476",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": "红色系",
+    "atmosphere": null,
+    "cone": null,
+    "color_rgb": [
+      201,
+      27,
+      4
+    ],
+    "color_rgb_all": [
+      [
+        201,
+        27,
+        4
+      ],
+      [
+        108,
+        6,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "39477",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Yellow",
+    "color_family_cn": "黄色系",
+    "atmosphere": null,
+    "cone": null,
+    "color_rgb": [
+      216,
+      181,
+      9
+    ],
+    "color_rgb_all": [
+      [
+        216,
+        181,
+        9
+      ],
+      [
+        247,
+        240,
+        165
+      ]
+    ]
+  },
+  {
+    "id": "39478",
+    "transparency": "Translucent",
+    "surface": "Semi-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "5-7",
+    "color_rgb": [
+      230,
+      172,
+      6
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "39482",
+    "transparency": "Semi-opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "6-10",
+    "color_rgb": [
+      166,
+      164,
+      156
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "41187",
+    "transparency": "Semi-opaque",
+    "surface": "Semi-glossy",
+    "color_family": "Purple",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "8-11",
+    "color_rgb": [
+      179,
+      130,
+      176
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "41212",
+    "transparency": "Transparent",
+    "surface": "Semi-glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "9-12",
+    "color_rgb": [
+      113,
+      177,
+      189
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "41347",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "05½-02",
+    "color_rgb": [
+      131,
+      154,
+      133
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "42374",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      208,
+      222,
+      222
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "42376",
+    "transparency": "Translucent",
+    "surface": "Semi-glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-11",
+    "color_rgb": [
+      208,
+      219,
+      220
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47969",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      121,
+      141,
+      82
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47970",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      81,
+      110,
+      54
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47971",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      76,
+      103,
+      56
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47972",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      220,
+      210,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47973",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      219,
+      199,
+      192
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47974",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      218,
+      171,
+      171
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47975",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      169,
+      114,
+      58
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47976",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      142,
+      75,
+      25
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47977",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      111,
+      50,
+      14
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47978",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      120,
+      151,
+      186
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47979",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      31,
+      92,
+      161
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47980",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      64,
+      153
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47981",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      242,
+      145,
+      104
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47982",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      239,
+      112,
+      52
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47983",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      240,
+      93,
+      9
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47985",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      209,
+      116,
+      114
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47986",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      190,
+      65,
+      72
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47987",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      177,
+      16,
+      36
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47988",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      221,
+      180,
+      160
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47990",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      211,
+      127,
+      102
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "47991",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      177,
+      86,
+      63
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49690",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "8-9",
+    "color_rgb": [
+      105,
+      99,
+      96
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49693",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "?",
+    "color_rgb": [
+      219,
+      222,
+      221
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49696",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      202,
+      203,
+      202
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49702",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      180,
+      200,
+      193
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49703",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      136,
+      141,
+      127
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49706",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      154,
+      163,
+      148
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49707",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10-12",
+    "color_rgb": [
+      151,
+      94,
+      86
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49708",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      106,
+      87,
+      80
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49709",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      162,
+      101,
+      95
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49710",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction, Oxidation",
+    "cone": "7",
+    "color_rgb": [
+      188,
+      185,
+      174
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49711",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "?",
+    "color_rgb": [
+      129,
+      110,
+      65
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49712",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "7",
+    "color_rgb": [
+      137,
+      147,
+      170
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49713",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "7-9",
+    "color_rgb": [
+      169,
+      145,
+      143
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49714",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      94,
+      102,
+      134
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49715",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "?",
+    "color_rgb": [
+      225,
+      221,
+      217
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "49762",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": null,
+    "cone": "?",
+    "color_rgb": [
+      92,
+      75,
+      46
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "54627",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      98,
+      22,
+      32
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "54628",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      160,
+      136,
+      89
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "54629",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      73,
+      50,
+      42
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "54630",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      206,
+      196,
+      185
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "55404",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      216,
+      209,
+      200
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "55409",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      217,
+      212,
+      204
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56097",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      217,
+      208,
+      201
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56201",
+    "transparency": "Semi-opaque",
+    "surface": "Semi-matte",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "5-6",
+    "color_rgb": [
+      225,
+      223,
+      212
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56230",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      4,
+      4,
+      90
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56232",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      4,
+      43,
+      122
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56233",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      7,
+      20,
+      104
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56235",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      20,
+      51,
+      112
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56239",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      6,
+      58
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56240",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      5,
+      19,
+      106
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56241",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      9,
+      15,
+      73
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56245",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      22,
+      71,
+      124
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "56247",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      4,
+      20,
+      93
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "61386",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      212,
+      214,
+      215
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "61480",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      198,
+      203,
+      208
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "62044",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      196,
+      187,
+      174
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "62045",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      194,
+      185,
+      168
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67301",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Green",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      157,
+      179,
+      170
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67303",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      233,
+      228,
+      218
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67305",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      160,
+      197,
+      194
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67306",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      219,
+      221,
+      222
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67313",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      70,
+      87,
+      146
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67315",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      97,
+      122,
+      174
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67317",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      236,
+      238,
+      239
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "67664",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      13,
+      20,
+      95
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "72404",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6-7",
+    "color_rgb": [
+      104,
+      137,
+      143
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "72407",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6-7",
+    "color_rgb": [
+      202,
+      190,
+      175
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "72408",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6-7",
+    "color_rgb": [
+      192,
+      176,
+      149
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "72409",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6-7",
+    "color_rgb": [
+      173,
+      180,
+      182
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "73702",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      213,
+      204,
+      195
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "75035",
+    "transparency": "Opaque",
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "6-8",
+    "color_rgb": [
+      214,
+      203,
+      190
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "78409",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      222,
+      206,
+      207
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "78410",
+    "transparency": "Translucent",
+    "surface": null,
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      183,
+      80,
+      77
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "78411",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Red",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      218,
+      156,
+      148
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "80968",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "4-5",
+    "color_rgb": [
+      140,
+      107,
+      78
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "90440",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      212,
+      206,
+      189
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "90442",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      219,
+      212,
+      195
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "90443",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      196,
+      204,
+      199
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "90630",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      201,
+      209,
+      203
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "90751",
+    "transparency": null,
+    "surface": null,
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      205,
+      212,
+      207
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "91162",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      197,
+      203,
+      199
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "92213",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      194,
+      195,
+      187
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "111067",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      145,
+      127,
+      100
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "111070",
+    "transparency": null,
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      205,
+      184,
+      141
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "113617",
+    "transparency": "Transparent",
+    "surface": "Glossy",
+    "color_family": "White",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "4-6",
+    "color_rgb": [
+      207,
+      205,
+      196
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "118118",
+    "transparency": "Opaque",
+    "surface": "Glossy",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "6",
+    "color_rgb": [
+      106,
+      153,
+      156
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121106",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Blue",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      159,
+      185,
+      185
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121119",
+    "transparency": "Semi-opaque",
+    "surface": "Satin",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Reduction",
+    "cone": "10",
+    "color_rgb": [
+      163,
+      179,
+      164
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121943",
+    "transparency": "Opaque",
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      141,
+      121,
+      77
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121944",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      84,
+      81,
+      78
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121945",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Yellow",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      116,
+      113,
+      103
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121946",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      143,
+      131,
+      102
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121947",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      121,
+      107,
+      81
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121949",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      60,
+      62,
+      63
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121950",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      63,
+      56,
+      49
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121951",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      127,
+      101,
+      77
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121953",
+    "transparency": "Translucent",
+    "surface": "Glossy",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      98,
+      55,
+      8
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121954",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      157,
+      129,
+      82
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121955",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Gray",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      96,
+      98,
+      94
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121956",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      145,
+      123,
+      73
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121957",
+    "transparency": "Opaque",
+    "surface": "Matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      123,
+      118,
+      104
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "121960",
+    "transparency": "Opaque",
+    "surface": "Satin-matte",
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "6",
+    "color_rgb": [
+      69,
+      63,
+      56
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "126620",
+    "transparency": "Opaque",
+    "surface": null,
+    "color_family": "Orange",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation, Reduction",
+    "cone": "9",
+    "color_rgb": [
+      216,
+      176,
+      81
+    ],
+    "color_rgb_all": null
+  },
+  {
+    "id": "404632",
+    "transparency": "Opaque",
+    "surface": "Glossy",
+    "color_family": "Black",
+    "color_family_cn": null,
+    "atmosphere": "Oxidation",
+    "cone": "9-10",
+    "color_rgb": [
+      16,
+      21,
+      41
+    ],
+    "color_rgb_all": null
+  }
+]
